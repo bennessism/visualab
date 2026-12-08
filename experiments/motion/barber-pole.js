@@ -11,7 +11,8 @@ export function mount(stage, options) {
     lastFrame=frame;
     lastTime=now;
     const poleH = Math.min(h*.82, R*2.6);
-    const poleW = Math.min(w*.37, poleH*.45);
+    const narrowW = Math.min(w*.37, poleH*.45);
+    const poleW = reveal?Math.min(w*.86,poleH):narrowW;
     const x=cx-poleW/2, y=cy-poleH/2;
 
     ctx.fillStyle='#0b1425';
@@ -27,7 +28,7 @@ export function mount(stage, options) {
     ctx.fillRect(x,y,poleW,poleH);
 
     // Bands move diagonally, although the window makes them appear to rise.
-    const period=Math.max(24,poleW*.4);
+    const period=Math.max(24,narrowW*.4);
     const offset=(phase*65)%(period*2);
     ctx.save();
     ctx.translate(cx,cy);
@@ -51,10 +52,10 @@ export function mount(stage, options) {
     ctx.stroke();
     if(reveal){
       ctx.strokeStyle='#8fe1bf';ctx.lineWidth=2;
-      ctx.setLineDash([6,5]);ctx.beginPath();
-      ctx.moveTo(x-poleW*.28,cy+poleH*.1);
-      ctx.lineTo(x+poleW*1.28,cy-poleH*.1);
-      ctx.stroke();ctx.setLineDash([]);
+      const d=poleW*.24, tip=poleW*.09;
+      ctx.strokeStyle='#102030';ctx.lineWidth=7;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(cx-d,cy-d);ctx.lineTo(cx+d,cy+d);ctx.lineTo(cx+d-tip,cy+d);ctx.moveTo(cx+d,cy+d);ctx.lineTo(cx+d,cy+d-tip);ctx.stroke();
+      ctx.strokeStyle='#8fe1bf';ctx.lineWidth=3;ctx.stroke();
     }
   },options);
 }
