@@ -2,7 +2,14 @@ import {animate} from '../../js/animation-core.js';
 
 // Genuine canvas animation: diagonal bands translate behind a tall, narrow aperture.
 export function mount(stage, options) {
-  return animate(stage, ({ctx,w,h,cx,cy,R,t,reveal}) => {
+  let phase=0, lastFrame=-1, lastTime=performance.now();
+  return animate(stage, ({ctx,w,h,cx,cy,R,frame,speed,reveal}) => {
+    const now=performance.now();
+    const dt=Math.min(0.05,Math.max(0,(now-lastTime)/1000));
+    if(frame===0) phase=0;
+    else if(frame!==lastFrame) phase=(phase+dt*speed/50)%1000000;
+    lastFrame=frame;
+    lastTime=now;
     const poleH = Math.min(h*.82, R*2.6);
     const poleW = Math.min(w*.37, poleH*.45);
     const x=cx-poleW/2, y=cy-poleH/2;
@@ -21,7 +28,7 @@ export function mount(stage, options) {
 
     // Bands move diagonally, although the window makes them appear to rise.
     const period=Math.max(24,poleW*.4);
-    const offset=(t*65)%period;
+    const offset=(phase*65)%(period*2);
     ctx.save();
     ctx.translate(cx,cy);
     ctx.rotate(-Math.PI/4);
@@ -39,7 +46,9 @@ export function mount(stage, options) {
     ctx.restore();
 
     ctx.strokeStyle='#9dcfe8';ctx.lineWidth=Math.max(2,poleW*.012);
-    ctx.strokeRect(x-1,y-1,poleW+2,poleH+2);
+    ctx.beginPath();
+    ctx.roundRect(x,y,poleW,poleH,radius);
+    ctx.stroke();
     if(reveal){
       ctx.strokeStyle='#8fe1bf';ctx.lineWidth=2;
       ctx.setLineDash([6,5]);ctx.beginPath();
