@@ -1,3 +1,3 @@
 import {wrap,line,circ,rect,poly} from '../../js/visual-utils.js';
 export function mount(stage){let reveal=false;function draw(){const blue='#9cdef8',gold='#ffb469',pink='#ec9bcf';let s='';s+=line(137,180,163,180,'white',5)+line(150,167,150,193,'white',5)+circ(440,180,15,gold)
-stage.innerHTML=wrap(s)}draw();return {animated:false,play(){},pause(){},speed(){},reveal(){reveal=!reveal;draw();return reveal},reset(){reveal=false;draw()},destroy(){stage.replaceChildren()}}}
+if(reveal)s+='<circle cx="440" cy="180" r="25" fill="none" stroke="#85e6b4" stroke-width="2" stroke-dasharray="5 4"/>'+line(150,215,440,215,'#85e6b4',2);stage.innerHTML=wrap(s)}draw();return {animated:false,play(){},pause(){},speed(){},reveal(){reveal=!reveal;draw();return reveal},reset(){reveal=false;draw()},destroy(){stage.replaceChildren()}}}
