@@ -1,3 +1,3 @@
 import {wrap,line,circ,rect,poly} from '../../js/visual-utils.js';
-export function mount(stage){let reveal=false;function draw(){const blue='#9cdef8',gold='#ffb469',pink='#ec9bcf';let s='';s=rect(50,26,500,306,'#737c8e');for(let y=0;y<8;y++)for(let x=-1;x<9;x++)s+=rect(50+x*70+(y%2?35:0),28+y*38,69,34,'#131f2d')
+export function mount(stage){let reveal=false;function draw(){const blue='#9cdef8',gold='#ffb469',pink='#ec9bcf';let s='';s='<defs><clipPath id="wall"><rect x="50" y="26" width="500" height="306"/></clipPath></defs><g clip-path="url(#wall)">'+rect(50,26,500,306,'#737c8e');for(let y=0;y<8;y++)for(let x=-1;x<9;x++)s+=rect(50+x*70+(y%2?35:0),28+y*38,70,34,x%2===0?'#131f2d':'#e4e4e4');s+='</g>';if(reveal)for(let y=1;y<8;y++)s+=line(50,26+y*38,550,26+y*38,'#85e6b4',2)
 stage.innerHTML=wrap(s)}draw();return {animated:false,play(){},pause(){},speed(){},reveal(){reveal=!reveal;draw();return reveal},reset(){reveal=false;draw()},destroy(){stage.replaceChildren()}}}
