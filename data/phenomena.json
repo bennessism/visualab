@@ -9,7 +9,8 @@
     "how": "Because the dots provide ambiguous front–back depth information, the same two-dimensional motion can support opposite three-dimensional rotations.",
     "terms": "Bistable perception · structure from motion",
     "demo": "sphere",
-    "module": "experiments/motion/ambiguous-rotation.js"
+    "module": "experiments/motion/ambiguous-rotation.js",
+    "revealNote": "Bright dots mark one possible near hemisphere; dim dots mark the far hemisphere. Without these depth cues, either rotation can be perceived."
   },
   {
     "id": "peripheral-drift",
@@ -21,7 +22,8 @@
     "how": "Certain luminance and color arrangements combined with small eye movements can produce apparent motion. The image itself is stationary.",
     "terms": "Peripheral drift illusion",
     "demo": "drift",
-    "module": "experiments/motion/peripheral-drift.js"
+    "module": "experiments/motion/peripheral-drift.js",
+    "revealNote": "The comparison remains completely stationary. Follow a single band with your eyes; apparent motion is not actual image movement."
   },
   {
     "id": "motion-aftereffect",
@@ -33,7 +35,8 @@
     "how": "Prolonged exposure to motion adapts direction-sensitive visual mechanisms, creating a temporary aftereffect.",
     "terms": "Motion aftereffect · waterfall illusion",
     "demo": "stripes",
-    "module": "experiments/motion/motion-aftereffect.js"
+    "module": "experiments/motion/motion-aftereffect.js",
+    "revealNote": "The comparison stops the stimulus. Look at the stationary pattern; any apparent reverse motion comes from adaptation, not animation."
   },
   {
     "id": "wagon-wheel",
@@ -45,7 +48,8 @@
     "how": "Repeated spoke patterns and temporal sampling can make the apparent rotational direction ambiguous, especially under periodic illumination or video sampling.",
     "terms": "Temporal aliasing · wagon-wheel effect",
     "demo": "wheel",
-    "module": "experiments/motion/wagon-wheel.js"
+    "module": "experiments/motion/wagon-wheel.js",
+    "revealNote": "Compare the smooth wheel with a periodically sampled wheel. A marked spoke exposes the true rotation; repeated spokes can appear to reverse."
   },
   {
     "id": "barber-pole",
@@ -57,7 +61,8 @@
     "how": "Although the striped pattern moves diagonally, the aperture hides much of its direction information. Motion signals at the aperture edges bias the perceived movement along the opening.",
     "terms": "Barber-pole illusion · aperture problem · motion integration",
     "demo": "barber",
-    "module": "experiments/motion/barber-pole.js"
+    "module": "experiments/motion/barber-pole.js",
+    "revealNote": "The square opening removes the strong vertical aperture cue. The arrow shows the actual diagonal translation of the stripes."
   },
   {
     "id": "point-light-walker",
@@ -69,7 +74,8 @@
     "how": "Coordinated motion of points at the joints provides strong cues to a body's structure and actions, even with no visible outline or surface.",
     "terms": "Biological motion · point-light display · Johansson walker",
     "demo": "walker",
-    "module": "experiments/motion/point-light-walker.js"
+    "module": "experiments/motion/point-light-walker.js",
+    "revealNote": "Connecting the same moving joints reveals the body structure underlying the dots."
   },
   {
     "id": "necker-cube",
@@ -81,7 +87,8 @@
     "how": "The drawing omits reliable depth cues, so the brain can organize its edges into two competing three-dimensional interpretations.",
     "terms": "Reversible figure · bistable perception",
     "demo": "cube",
-    "module": "experiments/ambiguous/necker-cube.js"
+    "module": "experiments/ambiguous/necker-cube.js",
+    "revealNote": "The two highlighted front faces show the competing depth interpretations of the same wireframe."
   },
   {
     "id": "rubins-vase",
@@ -93,7 +100,8 @@
     "how": "The same boundary can be assigned to different figures, changing which region appears to be foreground.",
     "terms": "Figure–ground reversal",
     "demo": "vase",
-    "module": "experiments/ambiguous/rubins-vase.js"
+    "module": "experiments/ambiguous/rubins-vase.js",
+    "revealNote": "The central region can be a vase, or the surrounding regions can become two facing profiles. The shared boundary stays unchanged."
   },
   {
     "id": "duck-rabbit",
@@ -105,7 +113,8 @@
     "how": "A single ambiguous outline activates multiple meaningful object interpretations.",
     "terms": "Ambiguous figure",
     "demo": "duck",
-    "module": "experiments/ambiguous/duck-rabbit.js"
+    "module": "experiments/ambiguous/duck-rabbit.js",
+    "revealNote": "The leftward projection is the duck's bill or the rabbit's ears; the same eye belongs to both interpretations."
   },
   {
     "id": "spinning-dancer",
@@ -117,7 +126,8 @@
     "how": "When depth cues are weak, the brain may interpret the silhouette’s rotation in either direction. Not everyone experiences a switch.",
     "terms": "Bistable motion perception",
     "demo": "dancer",
-    "module": "experiments/ambiguous/spinning-dancer.js"
+    "module": "experiments/ambiguous/spinning-dancer.js",
+    "revealNote": "The colored limbs provide an additional identity cue. The original silhouette alone does not specify which limb is in front."
   },
   {
     "id": "simultaneous-contrast",
@@ -129,7 +139,8 @@
     "how": "Surrounding luminance alters how bright an identical central patch appears.",
     "terms": "Simultaneous brightness contrast",
     "demo": "contrast",
-    "module": "experiments/color/simultaneous-contrast.js"
+    "module": "experiments/color/simultaneous-contrast.js",
+    "revealNote": "The continuous gray strip is exactly the same #888888 as both central squares."
   },
   {
     "id": "checker-shadow",
@@ -141,7 +152,8 @@
     "how": "The visual system estimates surface reflectance while accounting for illumination and context.",
     "terms": "Lightness constancy",
     "demo": "checker",
-    "module": "experiments/color/checker-shadow.js"
+    "module": "experiments/color/checker-shadow.js",
+    "revealNote": "Both marked squares are rendered with the same #888888 fill; the connecting strip makes their equality visible."
   },
   {
     "id": "afterimage",
@@ -153,7 +165,8 @@
     "how": "Visual adaptation changes the sensitivity of color-opponent responses, briefly producing complementary afterimages.",
     "terms": "Negative afterimage · chromatic adaptation",
     "demo": "afterimage",
-    "module": "experiments/color/afterimage.js"
+    "module": "experiments/color/afterimage.js",
+    "revealNote": "The neutral background contains no colored disk. Any remaining color is your temporary afterimage."
   },
   {
     "id": "whites-illusion",
@@ -165,7 +178,8 @@
     "how": "Their appearance depends on spatial organization and surrounding luminance; simple local contrast alone does not explain every case.",
     "terms": "White’s illusion",
     "demo": "whites",
-    "module": "experiments/color/whites-illusion.js"
+    "module": "experiments/color/whites-illusion.js",
+    "revealNote": "The comparison uses identical gray patches embedded in alternating black and white stripes, connected by a matching gray strip."
   },
   {
     "id": "muller-lyer",
@@ -177,7 +191,8 @@
     "how": "Arrowhead configurations influence perceived extent, even when the central segments have equal physical lengths.",
     "terms": "Müller–Lyer illusion",
     "demo": "muller",
-    "module": "experiments/geometry/muller-lyer.js"
+    "module": "experiments/geometry/muller-lyer.js",
+    "revealNote": "The endpoint guides align exactly: both central segments have equal length."
   },
   {
     "id": "ponzo",
@@ -189,7 +204,8 @@
     "how": "Converging context lines suggest distance, altering the apparent scale of equal image lengths.",
     "terms": "Ponzo illusion · size constancy",
     "demo": "ponzo",
-    "module": "experiments/geometry/ponzo.js"
+    "module": "experiments/geometry/ponzo.js",
+    "revealNote": "The converging lines are removed and the endpoints align: both bars have equal length."
   },
   {
     "id": "ebbinghaus",
@@ -201,7 +217,8 @@
     "how": "Surrounding circle sizes and spacing shift the perceived relative size of the center.",
     "terms": "Ebbinghaus illusion",
     "demo": "ebbinghaus",
-    "module": "experiments/geometry/ebbinghaus.js"
+    "module": "experiments/geometry/ebbinghaus.js",
+    "revealNote": "The surrounding circles are removed and the two center circles have identical diameters."
   },
   {
     "id": "cafe-wall",
@@ -213,7 +230,8 @@
     "how": "Staggered high-contrast tiles and mortar lines affect local orientation signals.",
     "terms": "Café wall illusion",
     "demo": "cafe",
-    "module": "experiments/geometry/cafe-wall.js"
+    "module": "experiments/geometry/cafe-wall.js",
+    "revealNote": "Straight horizontal guides show that the mortar lines are parallel, not tilted."
   },
   {
     "id": "kinetic-depth",
@@ -225,7 +243,8 @@
     "how": "Motion supplies information about three-dimensional structure, even when ordinary depth cues are missing.",
     "terms": "Kinetic depth effect · structure from motion",
     "demo": "sphere",
-    "module": "experiments/depth/kinetic-depth.js"
+    "module": "experiments/depth/kinetic-depth.js",
+    "revealNote": "Brightness and dot size encode the depth of the rotating sphere explicitly."
   },
   {
     "id": "hollow-face",
@@ -237,7 +256,8 @@
     "how": "Strong prior expectations that faces protrude can outweigh inconsistent depth cues.",
     "terms": "Hollow-face illusion",
     "demo": "face",
-    "module": "experiments/depth/hollow-face.js"
+    "module": "experiments/depth/hollow-face.js",
+    "revealNote": "The alternate image reveals the concave structure of the mask."
   },
   {
     "id": "ames-room",
@@ -249,7 +269,8 @@
     "how": "A specially shaped room viewed from one point can mimic ordinary rectangular geometry, biasing size judgments.",
     "terms": "Forced perspective · Ames room",
     "demo": "ames",
-    "module": "experiments/depth/ames-room.js"
+    "module": "experiments/depth/ames-room.js",
+    "revealNote": "The diagram is a schematic top view of a distorted room; unequal viewing distances can make equally tall people look different."
   },
   {
     "id": "impossible-trident",
@@ -261,7 +282,8 @@
     "how": "Local depth interpretations conflict when the whole picture is considered.",
     "terms": "Impossible object · blivet",
     "demo": "trident",
-    "module": "experiments/depth/impossible-trident.js"
+    "module": "experiments/depth/impossible-trident.js",
+    "revealNote": "The schematic highlights the incompatible three-prong and two-support interpretations."
   },
   {
     "id": "troxler-fading",
@@ -273,7 +295,8 @@
     "how": "Stable peripheral stimulation can become less noticeable through adaptation and limited eye-motion refresh.",
     "terms": "Troxler fading",
     "demo": "troxler",
-    "module": "experiments/attention/troxler-fading.js"
+    "module": "experiments/attention/troxler-fading.js",
+    "revealNote": "The same peripheral targets are outlined so their physical positions remain unmistakable."
   },
   {
     "id": "blind-spot",
@@ -285,7 +308,8 @@
     "how": "The optic disc has no photoreceptors; the visual system fills in the missing region.",
     "terms": "Physiological blind spot",
     "demo": "blindspot",
-    "module": "experiments/attention/blind-spot.js"
+    "module": "experiments/attention/blind-spot.js",
+    "revealNote": "The target remains physically present. The ring marks its location; disappearance depends on eye position and viewing distance."
   },
   {
     "id": "motion-induced-blindness",
@@ -297,7 +321,8 @@
     "how": "A moving visual surround can suppress awareness of otherwise visible stationary targets.",
     "terms": "Motion-induced blindness",
     "demo": "mid",
-    "module": "experiments/attention/motion-induced-blindness.js"
+    "module": "experiments/attention/motion-induced-blindness.js",
+    "revealNote": "The moving surround is removed. The orange target remains at exactly the same position."
   },
   {
     "id": "change-blindness",
@@ -309,6 +334,7 @@
     "how": "Interruptions can prevent reliable comparison between successive scenes, especially without focused attention.",
     "terms": "Change blindness · flicker paradigm",
     "demo": "change",
-    "module": "experiments/attention/change-blindness.js"
+    "module": "experiments/attention/change-blindness.js",
+    "revealNote": "The two scenes are displayed simultaneously so the changed circle color can be compared directly."
   }
 ]
