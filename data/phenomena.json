@@ -23,7 +23,7 @@
     "terms": "Peripheral drift illusion",
     "demo": "drift",
     "module": "experiments/motion/peripheral-drift.js",
-    "revealNote": "The comparison remains completely stationary. Follow a single band with your eyes; apparent motion is not actual image movement."
+    "revealNote": "The fixed markers provide stationary reference points. This black-and-white spiral is a static apparent-motion illustration, not a calibrated peripheral-drift stimulus."
   },
   {
     "id": "motion-aftereffect",
@@ -101,7 +101,7 @@
     "terms": "Figure–ground reversal",
     "demo": "vase",
     "module": "experiments/ambiguous/rubins-vase.js",
-    "revealNote": "The central region can be a vase, or the surrounding regions can become two facing profiles. The shared boundary stays unchanged."
+    "revealNote": "The cyan lines trace the shared boundary: the white vase and both dark profiles use the same contours."
   },
   {
     "id": "duck-rabbit",
@@ -114,7 +114,7 @@
     "terms": "Ambiguous figure",
     "demo": "duck",
     "module": "experiments/ambiguous/duck-rabbit.js",
-    "revealNote": "The leftward projection is the duck's bill or the rabbit's ears; the same eye belongs to both interpretations."
+    "revealNote": "The colored contours mark the two projections that can be read as a duck's bill or rabbit's ears. The highlighted eye is shared."
   },
   {
     "id": "spinning-dancer",
@@ -179,7 +179,7 @@
     "terms": "White’s illusion",
     "demo": "whites",
     "module": "experiments/color/whites-illusion.js",
-    "revealNote": "The comparison uses identical gray patches embedded in alternating black and white stripes, connected by a matching gray strip."
+    "revealNote": "The comparison samples the original gray patches. Nearly matching samples are connected; if they differ, their sampled colors are shown side by side."
   },
   {
     "id": "muller-lyer",
@@ -270,7 +270,7 @@
     "terms": "Forced perspective · Ames room",
     "demo": "ames",
     "module": "experiments/depth/ames-room.js",
-    "revealNote": "The diagram is a schematic top view of a distorted room; unequal viewing distances can make equally tall people look different."
+    "revealNote": "The dashed lines trace visible room boundaries and the yellow guides compare apparent heights in the image. This illustration does not establish actual room dimensions or equal physical heights."
   },
   {
     "id": "impossible-trident",
@@ -283,7 +283,7 @@
     "terms": "Impossible object · blivet",
     "demo": "trident",
     "module": "experiments/depth/impossible-trident.js",
-    "revealNote": "The schematic highlights the incompatible three-prong and two-support interpretations."
+    "revealNote": "Blue rings mark the three cylindrical ends. Orange lines trace the two rectangular roots and conflicting edge connections."
   },
   {
     "id": "troxler-fading",
